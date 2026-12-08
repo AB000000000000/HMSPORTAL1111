@@ -1,0 +1,95 @@
+import { SecurityItem } from '../types';
+
+export const PROPOSED_SECURITY_ITEMS: SecurityItem[] = [
+  {
+    id: 'auth',
+    title: 'Secure Authentication',
+    description: 'Enforces strong password rules, session timeouts, and multi-factor authentication (MFA) readiness for administrative and clinical accounts.',
+    category: 'architecture',
+    status: 'Verified Architecture',
+    icon: 'KeyRound',
+  },
+  {
+    id: 'rbac',
+    title: 'Role-Based Access Control',
+    description: 'Strict privilege segregation separating doctors, nursing staff, laboratory technicians, pharmacists, and finance personnel to prevent unauthorized record access.',
+    category: 'architecture',
+    status: 'Verified Architecture',
+    icon: 'ShieldAlert',
+  },
+  {
+    id: 'encryption',
+    title: 'Data Encryption',
+    description: 'End-to-end cryptographic protection: TLS 1.3 encryption in transit for all browser exchanges, and AES-256 encryption at rest across cloud database storage volumes.',
+    category: 'architecture',
+    status: 'Verified Architecture',
+    icon: 'Lock',
+  },
+  {
+    id: 'isolation',
+    title: 'Hospital-Level Data Isolation',
+    description: 'Logical tenant compartmentalization ensures each healthcare institution maintains isolated clinical databases and storage silos.',
+    category: 'architecture',
+    status: 'Verified Architecture',
+    icon: 'Layers',
+  },
+  {
+    id: 'audit-logs',
+    title: 'Comprehensive Audit Logs',
+    description: 'Immutable chronological tracking of record views, prescription modifications, bill revisions, and diagnostic uploads with user attribution and timestamps.',
+    category: 'architecture',
+    status: 'Verified Architecture',
+    icon: 'FileSpreadsheet',
+  },
+  {
+    id: 'automated-backups',
+    title: 'Automated Daily Backups',
+    description: 'Scheduled multi-zone cloud snapshots designed to protect patient records against hardware degradation and operational failures.',
+    category: 'architecture',
+    status: 'Verified Architecture',
+    icon: 'DatabaseBackup',
+  },
+  {
+    id: 'recovery-procedures',
+    title: 'Disaster Recovery Procedures',
+    description: 'Structured disaster recovery workflows and failover configurations to preserve clinical continuity and data durability.',
+    category: 'architecture',
+    status: 'Verified Architecture',
+    icon: 'RefreshCw',
+  },
+  {
+    id: 'privacy-controls',
+    title: 'Granular Privacy Controls',
+    description: 'Configurable data masking for sensitive diagnosis fields and patient demographic redaction for research and administrative reporting.',
+    category: 'architecture',
+    status: 'Verified Architecture',
+    icon: 'EyeOff',
+  },
+];
+
+export const ROADMAP_INTEROPERABILITY: SecurityItem[] = [
+  {
+    id: 'abdm-abha',
+    title: 'ABDM & ABHA Integration',
+    description: 'Planned milestone to support Ayushman Bharat Digital Mission (ABDM) protocols, ABHA creation, and consent-based health record linkage across Indian public health networks.',
+    category: 'roadmap',
+    status: 'Interoperability Roadmap',
+    icon: 'Network',
+  },
+  {
+    id: 'hl7-fhir',
+    title: 'HL7 FHIR Interoperability',
+    description: 'Planned standardization of clinical message schemas adopting HL7 FHIR Release 4 for interoperable clinical document exchange with national registries and third-party systems.',
+    category: 'roadmap',
+    status: 'Interoperability Roadmap',
+    icon: 'Binary',
+  },
+  {
+    id: 'third-party-integrations',
+    title: 'Third-Party Diagnostic & Device Integrations',
+    description: 'Planned open API gateway allowing biomedical analyzers, PACS imaging servers, and external accounting applications to interface securely.',
+    category: 'roadmap',
+    status: 'Interoperability Roadmap',
+    icon: 'Cpu',
+  },
+];

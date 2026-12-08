@@ -1,0 +1,6 @@
+{
+  "name": "HMS CURA",
+  "description": "Smart Hospital Management Software for India. Cloud-based HMIS designed for clinics, nursing homes, and multi-speciality hospitals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
